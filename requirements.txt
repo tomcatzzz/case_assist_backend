@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+langgraph
+langchain-core
+streamlit
+certifi
+python-dotenv
+pandas
+tabulate
